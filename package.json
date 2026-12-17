@@ -1,0 +1,1 @@
+{"description":"One midnight text from your pillow, written to /output/entry.txt.","license":"MIT","name":"pillow-texts-you-at-midnight","private":true,"scripts":{"start":"bun run main.ts"},"type":"module","version":"1.0.0"}
